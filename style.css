@@ -1,0 +1,25 @@
+#gallery img {
+    width: 200px;
+    cursor: pointer;
+    margin: 10px;
+  }
+  
+  #popup {
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  .hidden {
+    display: none;
+  }
+  
+  .box {
+    background: white;
+    padding: 20px;
+    text-align: center;
+  }
+  
